@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Profile Card</title>
+  <style>
+    :root {
+      --card-bg: #ffffff;
+      --card-border: rgba(0, 0, 0, 0.1);
+      --accent: #4f46e5;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --shadow: 0 18px 38px rgba(15, 23, 42, 0.08);
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #eef2ff 0%, #f7f7ff 100%);
+      color: var(--text);
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 2rem;
+    }
+
+    .card {
+      width: min(380px, 100%);
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.75rem 1.75rem 2rem;
+      text-align: center;
+    }
+
+    .avatar {
+      width: 104px;
+      height: 104px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #6366f1, #2563eb);
+      margin: 0 auto 1.25rem;
+      display: grid;
+      place-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .avatar::after {
+      content: "\f007";
+      font-family: "Font Awesome 5 Free";
+      font-weight: 900;
+      font-size: 3.5rem;
+      color: rgba(255, 255, 255, 0.85);
+      position: absolute;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      letter-spacing: -0.01em;
+    }
+
+    .stream {
+      margin: 0.35rem 0 1rem;
+      font-size: 0.925rem;
+      color: var(--muted);
+      letter-spacing: 0.01em;
+    }
+
+    .bio {
+      margin: 0;
+      color: var(--text);
+      line-height: 1.6;
+      font-size: 0.95rem;
+    }
+
+    .footer {
+      margin-top: 1.75rem;
+      border-top: 1px solid rgba(15, 23, 42, 0.08);
+      padding-top: 1rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <article class="card">
+    <div class="avatar" aria-label="Profile picture placeholder"></div>
+    <h1>Alex Sharma</h1>
+    <p class="stream">Computer Science • Full Stack Developer</p>
+    <p class="bio">
+      A passionate learner who enjoys turning ideas into polished web experiences. Currently exploring
+      modern frontend frameworks, building responsive UI components, and contributing to open-source.
+    </p>
+    <div class="footer">
+      <p>Pro Tip: Replace the avatar placeholder with an <code>&lt;img&gt;</code> and your own photo.</p>
+    </div>
+  </article>
+</body>
+</html>
